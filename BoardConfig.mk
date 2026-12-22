@@ -4,6 +4,9 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+# Xperia XZ2 Compact SO-05K partition layout
+TARGET_IS_DOCOMO := true
+
 # Inherit from tama-common
 -include device/sony/tama-common/BoardConfigCommon.mk
 
@@ -13,7 +16,7 @@ DEVICE_PATH := device/sony/apollo
 TARGET_SCREEN_DENSITY := 480
 
 # Kernel
-TARGET_KERNEL_CONFIG := tama_apollo_defconfig
+TARGET_KERNEL_CONFIG := aosp_tama_defconfig
 
 # HIDL
 DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/manifest.xml
